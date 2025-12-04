@@ -24,3 +24,5 @@ Thumbs.db
 pca_distribution.png
 adapt_notebook.py
 debug_notebook.py
+
+plots/
