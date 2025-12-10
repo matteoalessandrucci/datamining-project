@@ -1,1 +1,28 @@
-fedez_fibra_mp3/
+fedez_fibra_mp3/# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Project specific
+pca_distribution.png
+adapt_notebook.py
+debug_notebook.py
+
+plots/
