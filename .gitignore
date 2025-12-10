@@ -1,4 +1,4 @@
-fedez_fibra_mp3/# Python
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
@@ -26,3 +26,5 @@ adapt_notebook.py
 debug_notebook.py
 
 plots/
+
+fedez_fibra_mp3/
