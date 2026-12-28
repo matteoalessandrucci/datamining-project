@@ -29,3 +29,7 @@ plots/
 
 fedez_fibra_mp3/
 lid.176.bin
+
+processed_data/X_audio_final.npy
+processed_batches_fixed/
+processed_data_fixed/
